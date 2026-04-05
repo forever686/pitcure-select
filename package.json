@@ -1,0 +1,22 @@
+﻿{
+  "name": "picture-select",
+  "version": "0.2.0",
+  "description": "Visual Amazon product image classifier with editable rules and local archival workflow.",
+  "main": "scripts/start.js",
+  "scripts": {
+    "start": "node scripts/start.js",
+    "check": "node scripts/check.js",
+    "test": "node tests/run-tests.js"
+  },
+  "keywords": [
+    "amazon-images",
+    "image-classifier",
+    "workflow",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}

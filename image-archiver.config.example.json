@@ -1,0 +1,35 @@
+﻿{
+  "intakeDir": "./data/image-archiver/intake",
+  "archiveDir": "./data/image-archiver/archive",
+  "reviewDir": "./data/image-archiver/review",
+  "logDir": "./data/image-archiver/logs",
+  "errorDir": "./data/image-archiver/error",
+  "watchIntervalMs": 5000,
+  "minConfidence": 0.8,
+  "renameStrategy": "timestamp-original",
+  "dryRun": false,
+  "categories": [
+    {
+      "name": "screenshots",
+      "targetFolder": "screenshots",
+      "keywords": ["截图", "截屏", "screenshot"],
+      "extensions": [".png", ".jpg", ".jpeg", ".webp"]
+    },
+    {
+      "name": "invoices",
+      "targetFolder": "invoices",
+      "keywords": ["发票", "invoice", "receipt"],
+      "extensions": [".png", ".jpg", ".jpeg"]
+    },
+    {
+      "name": "product-images",
+      "targetFolder": "product-images",
+      "keywords": ["产品图", "商品图", "product", "sku"],
+      "extensions": [".png", ".jpg", ".jpeg", ".webp"]
+    }
+  ],
+  "classifier": {
+    "mode": "rules",
+    "command": ""
+  }
+}
